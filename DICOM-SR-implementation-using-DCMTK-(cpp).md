@@ -69,7 +69,7 @@ Image Reference + SCOORD 연결
     );
 ```
 
-### 6. Add Findings as TEXT Content Item
+### 6. Image Reference (CT Image)
 ```
     tree.addContentItem(
         DSRTypes::RT_contains,
