@@ -1,8 +1,11 @@
 # CT 판독 소견 텍스트 SR 생성
 
 . PACS 업로드 (C-STORE) → PACS Web Viewer
+
 . SR Viewer (RadiAnt / DCMTK(dsrdump) / Orthanc) 트리 표시 정상
+
 . Findings / Impression 분리
+
 . Image Reference + SCOORD 연결
 
 ### 1. header
