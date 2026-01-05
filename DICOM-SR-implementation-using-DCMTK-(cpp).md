@@ -21,8 +21,8 @@ Image Reference + SCOORD 연결
 
 ### 2. create sr doc
 ```
-DSRDocument srDoc;
-srDoc.createNewDocument(DSRTypes::DT_BasicTextSR);
+     DSRDocument srDoc;
+     srDoc.createNewDocument(DSRTypes::DT_BasicTextSR);
 ```
 
 ### 3. Patient/Study/Series/SOP metadata Configuration
